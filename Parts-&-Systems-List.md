@@ -17,6 +17,7 @@ ELECTRONIC SYSTEMS:
 
 -Geiger Counter
     
+    SEN-11345 from Sparkfun
     5V Logic
     Total Current 30mA
     LND712 Geiger Tube @ 560V
@@ -25,8 +26,9 @@ ELECTRONIC SYSTEMS:
     On Board Power and Status LEDs
     TTL (Active High) Output Pin from Tube
 
--Barometer
+-Altitude/Pressure Sensor
 
+    MPL3115A2 from Sparkfun
     1.95V to 3.6V Supply Voltage, internally regulated by LDO
     1.6V to 3.6V Digital Interface Supply Voltage
     Fully Compensated internally
@@ -44,6 +46,7 @@ ELECTRONIC SYSTEMS:
 
 -Temp & Humidity Sensor
 
+    HIH6130 from Sparkfun
     Operating Voltage: 2.3-5.5v
     Compensated humidity range: 10-90% RH
     Compensated temp. range 5-50°C
@@ -52,6 +55,7 @@ ELECTRONIC SYSTEMS:
 
 -Accelerometer & Magnetometer
 
+    MPU-9150 from Sparkfun
     Tri-Axis angular rate sensor (gyro) with a sensitivity up to 131 LSBs/dps and a full-scale range of ±250, ±500, ±1000, and ±2000dps
     Tri-Axis accelerometer with a programmable full scale range of ±2g, ±4g, ±8g and ±16g
     Tri-axis compass with a full scale range of ±1200µT
@@ -69,6 +73,13 @@ ELECTRONIC SYSTEMS:
     All Pins Broken Out to Standard 0.1" Spaced Headers
     Solder Jumper for Switching LSB of I2C Address
 
--UV Sensor
+-UV/IR Sensor
+
+    SI1145 from Adafruit
+    IR Sensor Spectrum: Wavelength: 550nm-1000nm (centered on 800)
+    Visible Light Sensor Spectrum: Wavelength: 400nm-800nm (centered on 530)
+    Voltage Supply: Power with 3-5VDC
+    Output Type: I2C address 0x60 (7-bit)
+    Operating Temperature: -40°C ~ 85°C
 
 -Cell Batteries
