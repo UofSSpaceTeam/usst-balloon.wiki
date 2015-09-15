@@ -27,6 +27,21 @@ ELECTRONIC SYSTEMS:
 
 -Barometer
 
+    1.95V to 3.6V Supply Voltage, internally regulated by LDO
+    1.6V to 3.6V Digital Interface Supply Voltage
+    Fully Compensated internally
+    Direct Reading, Compensated
+        Pressure: 20-bit measurement (Pascals)
+        Altitude: 20-bit measurement (meters)
+        Temperature: 12-bit measurement (degrees Celsius)
+    Programmable Events
+    Autonomous Data Acquisition
+    Resolution down to 1 ft. / 30 cm
+    32 Sample FIFO
+    Ability to log data up to 12 days using the FIFO
+    1 second to 9 hour data acquisition rate
+    I2C digital output interface (operates up to 400 kHz)
+
 -Temp & Humidity Sensor
 
     Operating Voltage: 2.3-5.5v
