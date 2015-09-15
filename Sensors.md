@@ -1,9 +1,9 @@
 Sensor wishlist:( in progress)
 
-https://www.sparkfun.com/products/12705 (UV sensor)
+http://www.robotshop.com/ca/en/uv-light-sensor-ml8511.html (UV sensor)
 
-https://www.sparkfun.com/products/11295 (humidity/temp)
+http://www.robotshop.com/ca/en/hih6130-humidity-temperature-sensor-breakout-board.html (humidity/temp)
 
-https://www.sparkfun.com/products/11084 (Altitude/pressure)
+http://www.robotshop.com/ca/en/mpl3115a2-i2c-barometric-pressure-temperaturealtitude-sensor-breakout-board.html (Altitude/pressure)
 
- https://www.sparkfun.com/products/10922 (GPS)
+http://www.robotshop.com/ca/en/copernicus-ii-dip-gps-module-breakout-board.html(GPS)
