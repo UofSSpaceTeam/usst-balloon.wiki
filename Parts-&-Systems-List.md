@@ -17,6 +17,15 @@ ELECTRONIC SYSTEMS:
 
 -Geiger Counter
 
+    5V Logic
+    Total Current 30mA
+    LND712 Geiger Tube @ 560V
+    ATMega328 Microcontroller
+    FTDI USB Interface
+    On Board Power and Status LEDs
+    TTL (Active High) Output Pin from Tube
+
+
 -Barometer
 
 -Temp. Gauge
