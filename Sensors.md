@@ -6,4 +6,4 @@ https://www.sparkfun.com/products/11295 (humidity/temp)
 
 https://www.sparkfun.com/products/11084 (Altitude/pressure)
 
-GPS (TBD)
+ https://www.sparkfun.com/products/10922 (GPS)
