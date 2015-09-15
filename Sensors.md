@@ -6,4 +6,6 @@ http://www.robotshop.com/ca/en/hih6130-humidity-temperature-sensor-breakout-boar
 
 http://www.robotshop.com/ca/en/mpl3115a2-i2c-barometric-pressure-temperaturealtitude-sensor-breakout-board.html (Altitude/pressure)
 
-http://www.robotshop.com/ca/en/copernicus-ii-dip-gps-module-breakout-board.html(GPS)
+http://www.robotshop.com/ca/en/copernicus-ii-dip-gps-module-breakout-board.html (GPS)
+
+Cameras (stand alone, Mobius cam?)
