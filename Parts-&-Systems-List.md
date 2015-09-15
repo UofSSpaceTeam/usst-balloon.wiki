@@ -53,7 +53,7 @@ ELECTRONIC SYSTEMS:
     True temperature-compensated digital I2C output
     Wide operating temperature range allows for use in many applications
 
--Accelerometer & Magnetometer
+-Accelerometer & Gyroscope
 
     MPU-9150 from Sparkfun
     Tri-Axis angular rate sensor (gyro) with a sensitivity up to 131 LSBs/dps and a full-scale range of ±250, ±500, ±1000, and ±2000dps
