@@ -25,12 +25,15 @@ ELECTRONIC SYSTEMS:
     On Board Power and Status LEDs
     TTL (Active High) Output Pin from Tube
 
-
 -Barometer
 
--Temp. Gauge
+-Temp & Humidity Sensor
 
--Humidity Sensor
+    Operating Voltage: 2.3-5.5v
+    Compensated humidity range: 10-90% RH
+    Compensated temp. range 5-50°C
+    True temperature-compensated digital I2C output
+    Wide operating temperature range allows for use in many applications
 
 -Accelerometer
 
