@@ -83,3 +83,6 @@ ELECTRONIC SYSTEMS:
     Operating Temperature: -40°C ~ 85°C
 
 -Cell Batteries
+
+-SD card reader
+  part no. BOB-12941
