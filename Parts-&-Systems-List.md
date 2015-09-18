@@ -84,5 +84,8 @@ ELECTRONIC SYSTEMS:
 
 -Cell Batteries
 
--SD card reader
-  part no. BOB-12941
+-*****Changed****SD card reader
+  part no. RB-Spa-656
+OpenLog Data Logger
+Found on http://www.robotshop.com/ca/en/openlog-data-logger.html
+It's easier to work with in for wiring purposes in the design. If you have any questions, just ask Thomas.
