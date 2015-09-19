@@ -76,6 +76,7 @@ ELECTRONIC SYSTEMS:
 -UV/IR Sensor
 
     SI1145 from Adafruit
+    http://www.adafruit.com/product/1777
     IR Sensor Spectrum: Wavelength: 550nm-1000nm (centered on 800)
     Visible Light Sensor Spectrum: Wavelength: 400nm-800nm (centered on 530)
     Voltage Supply: Power with 3-5VDC
