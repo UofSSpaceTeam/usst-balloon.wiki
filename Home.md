@@ -1,6 +1,3 @@
-#Welcome to the balloon-software wiki!
-Here is a good place to place all your design information. Look at the other pages for where stuff goes.
+#Welcome to the usst-balloon Wiki!
 
-Happy coding! :)
-
-**Bold**
+This will be a collection of design information for our annual High Altitude Balloon launch.
